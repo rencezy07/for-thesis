@@ -1,0 +1,150 @@
+/* Verifier Portal Styles - fallback for non-Tailwind environments */
+.verifier-login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1e3a8a, #1e40af, #1d4ed8);
+}
+.verifier-login-card {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  width: 400px;
+  text-align: center;
+  border-top: 4px solid #1e40af;
+}
+.verifier-login-logo {
+  display: block;
+  margin: 0 auto 1rem auto;
+  width: 5rem;
+  height: 5rem;
+}
+.verifier-login-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1e3a8a;
+  margin-bottom: 0.25rem;
+}
+.verifier-login-subtitle {
+  font-size: 1rem;
+  color: #64748b;
+  margin-bottom: 2rem;
+}
+.verifier-login-input {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  outline: none;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+.verifier-login-btn-primary {
+  width: 100%;
+  padding: 0.5rem 0;
+  border-radius: 0.75rem;
+  background: #1e40af;
+  color: #fff;
+  font-weight: 600;
+  transition: background 0.2s;
+  border: none;
+  cursor: pointer;
+}
+.verifier-login-btn-primary:hover {
+  background: #1e3a8a;
+}
+.verifier-login-message {
+  margin-top: 1.25rem;
+  font-size: 1rem;
+  color: #1e40af;
+  min-height: 24px;
+}
+.verifier-login-powered {
+  margin-top: 2rem;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  text-align: center;
+}
+.verifier-dashboard-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #eff6ff;
+  padding: 0 0.5rem;
+}
+.verifier-dashboard-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.verifier-dashboard-logo {
+  width: 5rem;
+  height: 5rem;
+  margin-bottom: 0.5rem;
+  filter: drop-shadow(0 2px 8px rgba(30,64,175,0.15));
+}
+.verifier-dashboard-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1e3a8a;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.02em;
+}
+.verifier-dashboard-form {
+  background: #fff;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 28rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-top: 4px solid #1e40af;
+  margin-bottom: 1.5rem;
+}
+.verifier-dashboard-input {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  width: 100%;
+  margin-bottom: 1rem;
+  outline: none;
+}
+.verifier-dashboard-btn-primary {
+  width: 100%;
+  padding: 0.75rem 0;
+  border-radius: 0.75rem;
+  background: #1e40af;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.125rem;
+  box-shadow: 0 2px 8px rgba(30,64,175,0.10);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.verifier-dashboard-btn-primary:hover {
+  background: #1e3a8a;
+}
+.verifier-dashboard-result {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+.verifier-dashboard-valid {
+  color: #15803d;
+}
+.verifier-dashboard-invalid {
+  color: #dc2626;
+}
+.verifier-dashboard-details {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: #334155;
+}

@@ -1,0 +1,43 @@
+
+
+/* Container */
+.login-page {
+  @apply min-h-screen flex items-center justify-center 
+         bg-gradient-to-br from-green-900 via-green-800 to-green-700;
+}
+
+/* Card */
+.login-card {
+  @apply bg-white p-10 rounded-2xl shadow-2xl w-[400px] text-center 
+         border-t-4 border-green-700;
+}
+
+/* Logo */
+.login-logo {
+  @apply mx-auto mb-4 w-20 h-20;
+}
+
+/* Title */
+.login-title {
+  @apply text-2xl font-bold text-green-900 mb-1;
+}
+
+.login-subtitle {
+  @apply text-sm text-gray-600 mb-8;
+}
+
+/* Buttons */
+.login-btn-primary {
+  @apply w-full py-2 rounded-xl bg-green-800 text-white font-semibold 
+         hover:bg-green-900 transition;
+}
+
+.login-btn-secondary {
+  @apply w-full mt-3 py-2 rounded-xl border border-gray-300 text-gray-700 
+         hover:bg-gray-50 transition;
+}
+
+/* Status message */
+.login-message {
+  @apply mt-5 text-sm text-gray-700 min-h-[24px];
+}
